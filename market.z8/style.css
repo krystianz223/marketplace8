@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+}
+
+/* NAV */
+.nav {
+    background: rgba(2,6,23,0.9);
+}
+
+.nav-inner {
+    max-width: 1100px;
+    margin: auto;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav a {
+    color: #38bdf8;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* WRAPPER */
+.wrapper {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px,1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(30,41,59,0.9);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative; /* 🔥 KLUCZ */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* PRICE */
+.price {
+    color: #22c55e;
+}
+
+/* BADGE */
+.badge {
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.available {
+    background: green;
+}
+
+.sold {
+    background: red;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background: #38bdf8;
+    color: black;
+    text-decoration: none;
+}
+
+/* FORM */
+.form-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background: rgba(30,41,59,0.9);
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.available {
+    background: #22c55e;
+    color: black;
+}
+
+.sold {
+    background: #ef4444;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+small {
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+#error {
+    margin-top: 10px;
+}
+
+.card p {
+    margin: 5px 0;
+}
